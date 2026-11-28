@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.esotion.com/sitemap.xml
+Sitemap: https://www.esotion.com/sitemap-index.xml
